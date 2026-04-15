@@ -1,0 +1,24 @@
+# 🔴 最大的坑：数据集（必须排除，否则仓库爆炸）
+dataset/imagenet/
+dataset/
+# 🟢 依赖/缓存
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# 🟡 实验临时文件（日志、检查点、权重）
+logs/
+checkpoints/
+*.pth
+*.tar.gz
+*.zip
+# 🟣 IDE/编辑器配置
+.idea/
+.vscode/
+# ⚪ 环境变量/敏感信息
+.env
+.env.local
+# ⚫ 其他临时文件
+.DS_Store
+Thumbs.db
